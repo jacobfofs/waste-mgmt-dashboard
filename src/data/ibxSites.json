@@ -1,0 +1,5 @@
+[
+  { "region": "AMER", "metro": "New York", "siteCodes": ["NY1", "NY2", "NY4"] },
+  { "region": "AMER", "metro": "Chicago", "siteCodes": ["CH1", "CH2"] },
+  { "region": "AMER", "metro": "Dallas", "siteCodes": ["DA1", "DA2", "DA3"] }
+]
